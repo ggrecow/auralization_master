@@ -1,4 +1,4 @@
-++ unreleased: all changes since v1.0 (22.09.2025), newest first
+++ v2.0 (11.12.2026): all changes since v1.0 (22.09.2025), newest first
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 ++ 25.11.2026 - computation time (small changes, results unchanged)
@@ -354,7 +354,7 @@ BREAKING CHANGES
 - relative <sounding_filepath> is interpreted relative to the .ini folder, not MATLAB's current folder
 
 ---------------------------------------------------------------------------------------------------------------------------------------
-++ DEFAULT values (.ini file), current state of all unreleased changes above
+++ DEFAULT values (.ini file), state of v2.0 (all changes above)
 
 	save_figs = 1, defined in auralization_master
 	generate_equalized_binaural = 0, defined in MASTER_auralization_EngineAirframe
@@ -365,6 +365,8 @@ BREAKING CHANGES
 	turb_friction_velocity, turb_surface_heat_flux, turb_abl_height - no default, required if consider_coherence_loss = 1
 	doppler_method = input, defined in get_doppler_method
 	convective_amplification = 0, defined in get_doppler_method (only used with doppler_method = delay_line)
+	hrtf_database = FABIAN, defined in get_hrtf_database (only used with binaural_signal = 1)
+	hutubs_subject - no default, required if hrtf_database = HUTUBS
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
