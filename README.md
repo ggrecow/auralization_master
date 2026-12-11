@@ -1,5 +1,9 @@
 # Framework for aircraft noise auralization 
 
+[![Release](https://img.shields.io/github/v/release/ggrecow/auralization_master)](https://github.com/ggrecow/auralization_master/releases/latest)
+[![License](https://img.shields.io/github/license/ggrecow/auralization_master)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17179378-blue)](https://doi.org/10.5281/zenodo.17179378)
+
 This repository contains MATLAB scripts that compose a framework for aircraft noise auralization. The framework deals with:
 
 - converting frequency-domain predictions from different partial sound sources of an operational aircraft into sound pressure signals in time domain;
